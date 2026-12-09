@@ -1,0 +1,69 @@
+# Secrets and env files: never in Git
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+# Sealed Secrets files are encrypted: they are allowed (sealed-*.yaml)
+
+# Kubernetes local access
+kubeconfig
+*.kubeconfig
+
+# Terraform (state can hold secrets)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+# .terraform.lock.hcl stays in Git on purpose
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Docker local overrides
+docker-compose.override.yml
+compose.override.yaml
+
+# Logs and temp files
+*.log
+logs/
+tmp/
+*.tmp
+*.bak
+*.swp
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Claude Code: personal settings stay local
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
