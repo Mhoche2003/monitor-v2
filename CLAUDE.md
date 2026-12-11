@@ -20,7 +20,7 @@ Owner: Maxime. Deadline: 10 January 2027.
 
 ## Security rules
 
-- Never write a secret in code, in a file, in a commit or in a log. Use placeholders and a .env.example file.
+- Never write a secret in code, in a file, in a commit or in a log. Use placeholders and a env.example file.
 - Least privilege by default: IAM, Kubernetes RBAC, GitHub token permissions.
 - Containers run as non-root. Pin base images and GitHub Actions to a version.
 - Stay inside this repo. Do not read or change ~/.claude, ~/.aws, ~/.kube or ~/.ssh.
